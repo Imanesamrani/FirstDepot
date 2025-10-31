@@ -1,0 +1,50 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "HelloWorldClient.Main",
+            "projectName": "tp5_GIT_dde6cbea"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "HelloWorldServer.Main",
+            "projectName": "tp5_GIT_dde6cbea"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "HelloWorldClient.Main",
+            "projectName": "tp4_GL_a93a454c",
+            "vmArgs": [
+                "-ORBInitialPort",
+                "9999"
+            ]
+        },
+        {
+            "type": "java",
+            "name": "Main(1)",
+            "request": "launch",
+            "mainClass": "HelloWorldServer.Main",
+            "projectName": "tp4_GL_a93a454c",
+            "vmArgs": [
+                "-ORBInitialPort",
+                "9999"
+            ]
+        }
+    ]
+}
